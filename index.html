@@ -27,25 +27,8 @@
             </div>
 
 
-            <!-- Flight, Hotel & Currency Summary Cards -->
-            <div class="w-full max-w-5xl grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs text-slate-200">
-                <!-- Flight Card -->
-                <div onclick="openFlightModal()" class="bg-white/10 p-3.5 rounded-xl backdrop-blur border border-white/15 flex items-center justify-between gap-3 hover:bg-white/20 transition group cursor-pointer shadow-sm text-left" title="點擊檢視完整航班動態與明細">
-                    <div class="flex items-center gap-3">
-                        <div class="w-9 h-9 rounded-lg bg-sky-500/30 flex items-center justify-center text-sky-300 shrink-0 group-hover:scale-110 transition-transform">
-                            <i class="fa-solid fa-plane-up text-base"></i>
-                        </div>
-                        <div>
-                            <span class="text-sky-300 font-bold block group-hover:underline flex items-center gap-1">
-                                泰國亞航 (FD242 / FD243) <i class="fa-solid fa-circle-info text-[10px] opacity-80"></i>
-                            </span>
-                            <span class="text-slate-300 block">去 11/20 05:55 T1 ➔ 10:40 CTS</span>
-                            <span class="text-slate-300 block">回 11/26 14:00 CTS ➔ 17:55 T1</span>
-                        </div>
-                    </div>
-                    <i class="fa-solid fa-chevron-right text-sky-300/60 text-xs group-hover:translate-x-1 transition-transform"></i>
-                </div>
-
+            <!-- Hotel & Currency Summary Cards -->
+            <div class="w-full max-w-5xl grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-slate-200">
                 <!-- Hotel Card -->
                 <a href="https://www.google.com/maps/search/?api=1&query=Hotel+Gracery+Sapporo&query_place_id=ChIJQ41CY3UpC18R-2j-UIspczI" target="_blank" rel="noopener noreferrer" class="bg-white/10 p-3.5 rounded-xl backdrop-blur border border-white/15 flex items-center justify-between gap-3 hover:bg-white/20 transition group cursor-pointer shadow-sm text-left" title="點擊在 Google 地圖開啟格拉斯麗札幌飯店位置">
                     <div class="flex items-center gap-3">
@@ -82,108 +65,6 @@
             </div>
         </div>
     </header>
-
-    <!-- Flight Modal -->
-    <div id="flight-modal" class="fixed inset-0 bg-slate-900/70 backdrop-blur-md z-50 hidden flex items-center justify-center p-4 transition-opacity duration-300">
-        <div class="bg-white w-full max-w-xl rounded-3xl shadow-2xl overflow-hidden border border-slate-100 flex flex-col max-h-[90vh]">
-            <div class="bg-gradient-to-r from-slate-900 to-sky-950 text-white p-5 flex justify-between items-center relative">
-                <div class="flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-xl bg-sky-500/20 text-sky-400 flex items-center justify-center font-bold text-lg border border-sky-400/30">
-                        <i class="fa-solid fa-plane-departure"></i>
-                    </div>
-                    <div>
-                        <h3 class="text-lg font-bold">泰國亞洲航空 直飛航班資訊</h3>
-                        <p class="text-slate-300 text-xs">Taipei (TPE) ⇄ Sapporo (CTS) 對照與時間表</p>
-                    </div>
-                </div>
-                <button onclick="closeFlightModal()" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-slate-300 hover:text-white flex items-center justify-center transition">
-                    <i class="fa-solid fa-xmark text-lg"></i>
-                </button>
-            </div>
-
-            <div class="p-6 overflow-y-auto space-y-5 text-slate-700 text-sm">
-                <div class="bg-sky-50/70 p-4 rounded-2xl border border-sky-100 space-y-3">
-                    <div class="flex justify-between items-center border-b border-sky-200/60 pb-2">
-                        <span class="font-bold text-sky-900 flex items-center gap-1.5">
-                            <i class="fa-solid fa-plane-circle-check text-sky-600"></i> 去程：2026/11/20 (五)
-                        </span>
-                        <span class="bg-sky-600 text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full">泰國亞航 FD242</span>
-                    </div>
-                    <div class="grid grid-cols-3 items-center text-center">
-                        <div class="text-left">
-                            <span class="text-2xl font-black text-slate-800 block">05:55</span>
-                            <span class="font-bold text-slate-700 text-xs block">台北桃園 (TPE)</span>
-                            <span class="text-slate-500 text-[11px]">第一航廈 T1</span>
-                        </div>
-                        <div class="flex flex-col items-center px-2">
-                            <span class="text-[10px] text-slate-400 mb-0.5">約 3 hrs 45 mins</span>
-                            <div class="w-full flex items-center gap-1">
-                                <div class="h-[2px] bg-sky-300 flex-grow"></div>
-                                <i class="fa-solid fa-plane text-sky-600 text-xs transform rotate-90"></i>
-                                <div class="h-[2px] bg-sky-300 flex-grow"></div>
-                            </div>
-                            <span class="text-[10px] text-emerald-600 font-medium mt-0.5">直飛航班</span>
-                        </div>
-                        <div class="text-right">
-                            <span class="text-2xl font-black text-slate-800 block">10:40</span>
-                            <span class="font-bold text-slate-700 text-xs block">新千歲 (CTS)</span>
-                            <span class="text-slate-500 text-[11px]">國際線 Terminal I</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="bg-amber-50/70 p-4 rounded-2xl border border-amber-100 space-y-3">
-                    <div class="flex justify-between items-center border-b border-amber-200/60 pb-2">
-                        <span class="font-bold text-amber-900 flex items-center gap-1.5">
-                            <i class="fa-solid fa-plane-arrival text-amber-600"></i> 回程：2026/11/26 (四)
-                        </span>
-                        <span class="bg-amber-600 text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full">泰國亞航 FD243</span>
-                    </div>
-                    <div class="grid grid-cols-3 items-center text-center">
-                        <div class="text-left">
-                            <span class="text-2xl font-black text-slate-800 block">14:00</span>
-                            <span class="font-bold text-slate-700 text-xs block">新千歲 (CTS)</span>
-                            <span class="text-slate-500 text-[11px]">國際線 Terminal I</span>
-                        </div>
-                        <div class="flex flex-col items-center px-2">
-                            <span class="text-[10px] text-slate-400 mb-0.5">約 4 hrs 55 mins</span>
-                            <div class="w-full flex items-center gap-1">
-                                <div class="h-[2px] bg-amber-300 flex-grow"></div>
-                                <i class="fa-solid fa-plane text-amber-600 text-xs transform rotate-90"></i>
-                                <div class="h-[2px] bg-amber-300 flex-grow"></div>
-                            </div>
-                            <span class="text-[10px] text-emerald-600 font-medium mt-0.5">直飛航班</span>
-                        </div>
-                        <div class="text-right">
-                            <span class="text-2xl font-black text-slate-800 block">17:55</span>
-                            <span class="font-bold text-slate-700 text-xs block">台北桃園 (TPE)</span>
-                            <span class="text-slate-500 text-[11px]">第一航廈 T1</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-2 text-xs text-slate-600">
-                    <strong class="text-slate-800 block font-semibold flex items-center gap-1.5 text-sm">
-                        <i class="fa-solid fa-triangle-exclamation text-amber-500"></i> 登機與行李提醒
-                    </strong>
-                    <ul class="space-y-1 list-disc pl-4">
-                        <li>去程起飛時間為 <strong>05:55 AM</strong>，請務必於 <strong>03:30 ~ 04:00 AM</strong> 前抵達桃園機場 T1 辦理報到。</li>
-                        <li>回程於新千歲機場 <strong>14:00 PM</strong> 起飛，建議最遲於 <strong>11:30 AM</strong> 抵達機場，留時間逛國內線伴手禮。</li>
-                        <li>請先將 <strong>Visit Japan Web</strong> 入境手續 QR Code 填寫完成並截圖備用。</li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="p-4 bg-slate-50 border-t border-slate-100 flex justify-between items-center gap-3">
-                <button onclick="openStandaloneFlightWindow()" class="px-3.5 py-2 rounded-xl text-xs font-semibold text-sky-700 hover:bg-sky-100 transition flex items-center gap-1.5">
-                    <i class="fa-solid fa-window-restore"></i> 開啟獨立視窗
-                </button>
-                <button onclick="closeFlightModal()" class="px-5 py-2 rounded-xl text-xs font-bold bg-slate-800 hover:bg-slate-900 text-white transition">
-                    關閉
-                </button>
-            </div>
-        </div>
-    </div>
 
     <!-- Currency Modal (Pop-up Window) -->
     <div id="currency-modal" class="fixed inset-0 bg-slate-900/70 backdrop-blur-md z-50 hidden flex items-center justify-center p-4 transition-opacity duration-300">
@@ -721,7 +602,7 @@
                                     <input type="checkbox" data-id="d7-3" class="mt-1 h-4 w-4 rounded text-rose-600 focus:ring-rose-500 task-checkbox">
                                     <div class="text-sm">
                                         <span class="font-semibold text-slate-800">14:00 日本時間起飛回台灣 ➔ 17:55 台灣時間抵達</span>
-                                        <p class="text-slate-500 text-xs mt-0.5">搭乘泰國亞航 (FD243) 返回台灣，結束美好的北海道 7 天 6 夜之旅。</p>
+                                        <p class="text-slate-500 text-xs mt-0.5">搭機返回台灣，結束美好的北海道 7 天 6 夜之旅。</p>
                                     </div>
                                 </label>
                             </div>
@@ -731,7 +612,6 @@
                             <div>
                                 <h4 class="font-bold text-sky-900 text-sm mb-2 flex items-center gap-1.5"><i class="fa-solid fa-plane"></i> 返程航班叮嚀</h4>
                                 <ul class="text-xs space-y-2 text-slate-600">
-                                    <li><strong class="text-slate-800">航班編號：</strong>泰國亞航 FD243（14:00 CTS ➔ 17:55 TPE）。</li>
                                     <li><strong class="text-slate-800">機場預留時間：</strong>新千歲機場非常好逛，建議提早抵達辦理手續。</li>
                                 </ul>
                             </div>
